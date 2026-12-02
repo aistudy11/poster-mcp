@@ -1,6 +1,6 @@
 # Poster developer guide
 
-Updated 2026-10-19. Use the existing Poster API and the `PosterApi` export in this package. This guide covers text-to-poster quoting, approved creation, continuing the same job and reading your result. It adds no API, account, billing system or separate SDK.
+Updated 2026-12-02. Official web overview: [poster.sh/developers](https://poster.sh/developers). Use the existing Poster API and the `PosterApi` export in this package. This guide covers text-to-poster quoting, approved creation, continuing the same job and reading your result. It adds no API, account, billing system or separate SDK.
 
 ## Choose your entry point
 

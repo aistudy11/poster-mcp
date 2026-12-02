@@ -8,7 +8,7 @@ Use it for café openings, event announcements, product launches or promotional 
 
 **Four shared tools · Local stdio · Hosted Streamable HTTP · ChatGPT/Claude read-only verified · Gemini unverified · Your own Poster credits · MIT adapter**
 
-[Website](https://poster.sh) · [API Keys](https://poster.sh/api-keys) · [Releases](https://github.com/aistudy11/poster-mcp/releases) · [Report an issue](https://github.com/aistudy11/poster-mcp/issues)
+[Website](https://poster.sh) · [Developers](https://poster.sh/developers) · [API Keys](https://poster.sh/api-keys) · [Releases](https://github.com/aistudy11/poster-mcp/releases) · [Report an issue](https://github.com/aistudy11/poster-mcp/issues)
 
 ## Remote web connection — verified acceptance scopes
 
